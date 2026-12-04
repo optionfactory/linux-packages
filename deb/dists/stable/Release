@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 04 Dec 2026 22:11:55 +0000
+Label: optionfactory
+Origin: optionfactory
+Suite: stable
+MD5Sum:
+ d8afd4431fce7c0f9cd4b18dcff8dd0d             8654 main/binary-amd64/Packages
+ 4bcf26f0afb1b97e6eaee8fbd1efd0bc             3745 main/binary-amd64/Packages.gz
+SHA1:
+ 34d28be2c22d7c0e72f1d54ad5d83e4e37b8f31a             8654 main/binary-amd64/Packages
+ e789c8f57ae6fb28b206f4c222fd265dbea375e0             3745 main/binary-amd64/Packages.gz
+SHA256:
+ 856230c33b5f52681465a5783c3bc8a9e862db42997abded2bf4798183046565             8654 main/binary-amd64/Packages
+ b943deb5e518e880e0251ca9072fe44cd4f126ae5ee1ebf6b5c720004dc3a5ce             3745 main/binary-amd64/Packages.gz
+SHA512:
+ 5227e01f728b15b5cd49609c26b46ed7a2fbb14b38ab7541c1ebea4745dffe3e3125169d720addb1810838b2a8ba6bccf4b7ee6c8818ddcd559ad0278369be62             8654 main/binary-amd64/Packages
+ 0611a0a9e8e1dd132ba1e43577c4df81dc6ab9313bdb9f978c11f0c6a12f4daf4bb80da253ed27eb031149c49a318e48ecef98d3479b5e2aefb1660305c7548b             3745 main/binary-amd64/Packages.gz
