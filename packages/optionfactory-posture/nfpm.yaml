@@ -13,7 +13,7 @@ description: |-
   AppArmor, journald, clock synchronization, the screen lock and automatic
   login, describes the hardware and the listening ports, and posts the outcome
   to a collector, queueing the reports while it is unreachable. Runs only once
-  /etc/optionfactory-posture/config sets POSTURE_COLLECTOR and POSTURE_TANG_URL.
+  /etc/optionfactory-posture/config sets POSTURE_COLLECTOR.
 contents:
   - src: ./optionfactory-posture
     dst: /usr/bin/optionfactory-posture
