@@ -1,0 +1,17 @@
+name: walt
+arch: amd64
+version: ${VERSION}
+release: 1
+maintainer: Roberto Ferranti <roberto@optionfactory.net>
+homepage: https://github.com/optionfactory/walt
+license: MIT
+section: web
+description: |-
+  A static site behind a Google login, replaced by a publication with a token
+  Serves a static site, generated elsewhere, to the accounts of one Google
+  Workspace domain, and replaces it with the site a publication brings. The
+  binary only: the service, its user and its settings are up to the server.
+contents:
+  - src: ./walt
+    dst: /usr/bin/walt
+    file_info: {mode: 0755}

@@ -99,6 +99,7 @@ Updates arrive with the usual `apt upgrade`, `dnf upgrade` or `zypper update`.
 | `optionfactory-posture` (Debian and Ubuntu only) | [optionfactory-posture](https://github.com/optionfactory/optionfactory-posture) |
 | `optionfactory-hooks` (Debian and Ubuntu only) | [optionfactory-hooks](https://github.com/optionfactory/optionfactory-hooks) |
 | `elaine` | [elaine](https://github.com/optionfactory/elaine) |
+| `walt` | [walt](https://github.com/optionfactory/walt) |
 | `rbw` | [doy/rbw](https://github.com/doy/rbw), upstream release binaries repackaged |
 | `aws-cli` (Debian and Ubuntu only) | [AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), the official Linux build repackaged; replaces the distribution's `awscli` |
 
