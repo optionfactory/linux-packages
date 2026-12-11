@@ -1,13 +1,13 @@
 name: optionfactory-posture
 arch: amd64
 version: ${VERSION}
-release: 1
+release: 2
 maintainer: Roberto Ferranti <roberto@optionfactory.net>
 homepage: https://github.com/optionfactory/optionfactory-posture
 license: MIT
 section: admin
 description: |-
-  Security posture of a workstation, reported hourly to a collector
+  Security posture of a workstation, reported every two hours to a collector
   Checks disk encryption, pending updates and reboots, automatic updates,
   firewall, published Docker ports, sshd, accounts without a password,
   AppArmor, journald, clock synchronization, the screen lock and automatic
