@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 15:02:09 +0000
+Label: optionfactory
+Origin: optionfactory
+Suite: stable
+MD5Sum:
+ 1fe9044c93a03f71dbbaeaa5fa94225e             9543 main/binary-amd64/Packages
+ 3459433048210129e1e4ea4e51826ded             4069 main/binary-amd64/Packages.gz
+SHA1:
+ ec53d8beba6db4ee8aeaba369cad70b83ff4c87e             9543 main/binary-amd64/Packages
+ e111ddfd9303511cc9fc7084213501dd39222403             4069 main/binary-amd64/Packages.gz
+SHA256:
+ e11720a58b824d57f86f45d263ab2afcd4e70515f4cc56158021c6e14987ac33             9543 main/binary-amd64/Packages
+ acc3b9fd5398da9a32abd78f3366b7503065a620fd005c82d49d05628b582373             4069 main/binary-amd64/Packages.gz
+SHA512:
+ c38c2ade0252a3a86b03c0f8bf614ac5feb4dad47d674fe99aec0197609d71b4b366bf32a4d311b43276bd33578746c090aacf851cbd047d4801dbb80919a36c             9543 main/binary-amd64/Packages
+ f5dd6d116e06341a14b58cd4e06b938f7f9d9dd64aa7e0f23e52432e323dbf6934ddf66d791fe7b3b8736b748a5d86cd8e332b9b83cd00d337bd041bf492dc99             4069 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSf5s3Cs3fs9U1+l0WAx5yJYrAzuwUCax1h8QAKCRCAx5yJYrAz
+uxLWAQDFHq/Pukk0X93FY6b7lX6pWW4W+O2DuFCIZsyWBJcoaAEAyCIrcDxhUxI1
+WwhCkCAdM0AeW5jbbMtTZFG14oCbfgk=
+=4J/K
+-----END PGP SIGNATURE-----

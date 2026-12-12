@@ -1,0 +1,208 @@
+Package: aws-cli
+Architecture: amd64
+Version: 2.43.7-1
+Priority: optional
+Section: utils
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 272362
+Provides: awscli
+Conflicts: awscli
+Replaces: awscli
+Filename: pool/main/aws-cli_2.43.7-1_amd64.deb
+Size: 77279162
+MD5sum: 81a8b82cc0a6ed541391f7ed0fb44783
+SHA1: 42f628f6ca7a2372218d6ad9f2347f204ead695b
+SHA256: f76dafa55e498b492827f8c4cd9a3cbcd2d24307b2a0fb3317c440093d068b6b
+SHA512: d0ca4639dfa0f25cf363c79836d0743cf24bb65bd52c92a8f82b4dbb3319204263553a12d4d127cf0cbd7c638dd816eb80731dba2f8704a2bbee71b7c04c8f46
+Homepage: https://github.com/aws/aws-cli
+Description: AWS command line interface, version 2
+ The aws command for every AWS service, with the IAM Identity Center (SSO)
+ login. The official Linux build, repackaged: Ubuntu 24.04 and Mint 22 have no
+ awscli package, and Debian's stays at the version of the release.
+
+Package: docker-bluff
+Architecture: amd64
+Version: 1.1.4-1
+Priority: optional
+Section: devel
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 548
+Depends: libcap2-bin
+Suggests: docker-ce | docker.io | docker-engine, systemd
+Filename: pool/main/docker-bluff_1.1.4-1_amd64.deb
+Size: 296114
+MD5sum: bb2e76689deeda16fdad13a6116eac76
+SHA1: ce74011bccf0c7f39511fcacbaa46428af1ebfc8
+SHA256: 0c46b34170320ef4572a618410b67bef30acaa90b674c89de3efd8bb20d39840
+SHA512: f54076097f776df76287ece292479678699ee7f458a9f539a26feb093df3d1aebb75080c2aa27af037c1a480f943bec68bd1176ca723d8a0d243fc593e4a53c3
+Homepage: https://github.com/optionfactory/docker-heist
+Description: docker run wrapper that fixes bind-mount UID/GID mismatches
+ Wraps a container's bind mounts in Linux idmapped mounts so the host user and
+ the container user each see the files as their own, at native speed, with no
+ bindfs/FUSE and no recursive chown. A developer tool for trusted,
+ single-tenant workstations, runnable only by the docker group.
+
+Package: docker-intrude
+Architecture: amd64
+Version: 1.1.4-1
+Priority: optional
+Section: devel
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 476
+Depends: libcap2-bin
+Suggests: docker-ce | docker.io | docker-engine
+Filename: pool/main/docker-intrude_1.1.4-1_amd64.deb
+Size: 255578
+MD5sum: 5d9054e64aaf58e4c2aa154681455637
+SHA1: ae46c3ef01a19ac5a38f8524d195cb9b279483c3
+SHA256: 38f36ea252df4b7f6a19ff937af9245791186e64284fd92e7f18225932aa615c
+SHA512: 06c4399ee40a9683ee9aaab6749908ad6ce64a73ca29193332992c5efb2bdb9bd95dcb44e86c76283d16782a232192ede364e521849f248da5bb01ede3352fd8
+Homepage: https://github.com/optionfactory/docker-heist
+Description: Runs a host command inside a specific Docker network's namespace
+ Lets host tools (psql, curl, a debugger, your app) reach container IPs and
+ service DNS names on a Docker network without being dockerized and without
+ publishing ports, still running as the invoking user. A developer tool for
+ trusted, single-tenant workstations, runnable only by the docker group.
+
+Package: docker-snitch
+Architecture: amd64
+Version: 1.1.4-1
+Priority: optional
+Section: utils
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 452
+Filename: pool/main/docker-snitch_1.1.4-1_amd64.deb
+Size: 241042
+MD5sum: 1c925b3ef4a6f34008de100601ba3477
+SHA1: 558afbe656f6cce973e38ee8354fac382cd9cf28
+SHA256: 8f8f4a7c9d80a39c13e0f6ad978336a40978ea8fa6756871fdc0357dbbfd556e
+SHA512: 44b3f676f385a827e8f19bcbe219b4d97780375f3488e4a60a4c41b672a747e7e64dad03205396c50c7e3764302ff3f638dd7b51008c1b6cef3d05db97d6b2c7
+Homepage: https://github.com/optionfactory/docker-heist
+Description: Relays a daemon's file-only logs to stderr, compacting them
+ Runs a command and relays whatever is appended to a set of files to stderr,
+ removing from the files what it has relayed, so daemons that insist on
+ writing logs to regular files reach "docker logs" without the files growing
+ forever.
+
+Package: elaine
+Architecture: amd64
+Version: 1.12.2-1
+Priority: optional
+Section: devel
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 21158
+Filename: pool/main/elaine_1.12.2-1_amd64.deb
+Size: 7816716
+MD5sum: 84c5037bda94a7d3c19c4fcbf30678b5
+SHA1: 414f96197b06d09646420301264ace1418b83cd2
+SHA256: cb9dc132ad5f1b6f318ff79d0e4ccbd9ed8334eced7f9388d7cdf745c942c140
+SHA512: 2fd2d67fdfd2e36cd785e6a617af6a8693d7b389b95641aefbfd51b679c474453be16181770fb3fa3f14d626059a0e81d29bc944545b72b84a675d3a1941672f
+Homepage: https://github.com/optionfactory/elaine
+Description: Governance, vulnerabilities and outdated dependencies of GitHub repositories
+ Syncs the repositories of a GitHub organization, scans them for elaine.yaml
+ manifests, known vulnerabilities and outdated dependencies, and serves the
+ results on a dashboard. Scanning can run on another machine that pushes the
+ results to the dashboard. The binary only: the service, its user and its
+ settings are up to the server.
+
+Package: optionfactory-hooks
+Architecture: amd64
+Version: 0.4.7-1
+Priority: optional
+Section: net
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 9562
+Filename: pool/main/optionfactory-hooks_0.4.7-1_amd64.deb
+Size: 3585130
+MD5sum: bbb17a177837ca18e0e23991fae0fcba
+SHA1: e75b1e671cefb2d9b35bf07ae9a9dd13d3b7bb84
+SHA256: f42faf5ecfcef8faae5b109735b0bb64d297ae1db20a1bb18da1e88079b0a9c1
+SHA512: f8081521d8c1b1739bd41edf03e1a97352f7d08d4778862a3508ea73c7081c6a66367afdd42ce23853c8c77d008e0e6854468506c8265106632a244347005e6a
+Homepage: https://github.com/optionfactory/optionfactory-hooks
+Description: Events of GitHub, ClickUp and scripts posted to Matrix rooms
+ An appservice of a Matrix homeserver: each source posts as its own bot, rooms
+ subscribe with commands, scripts send through per-room hook tokens. The
+ binary only: the service, its user and its settings are up to the server.
+
+Package: optionfactory-posture
+Architecture: amd64
+Version: 0.12.0-1
+Priority: optional
+Section: admin
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 10540
+Filename: pool/main/optionfactory-posture_0.12.0-1_amd64.deb
+Size: 4170346
+MD5sum: f7cf4df97bf857ddfcf8d92ddda6979d
+SHA1: 14d28c4b7a7205da1a7342f8c8d79a12595ad3fc
+SHA256: 3b6cce0714ef09bcc99e8de194d208fbbba3051c1c8bd3ddbb543adc0f506fe4
+SHA512: 71338b2a5469f9c04c203100b540678330491c6f6174d834ece2a22549ade9938a3834b12781f6bdf99c2349d319fcbfe0bdd7caae80efdf7753adfb31299897
+Homepage: https://github.com/optionfactory/optionfactory-posture
+Description: Security posture of a workstation, reported every two hours to a collector
+ Checks disk encryption, pending updates and reboots, automatic updates,
+ firewall, published Docker ports, sshd, accounts without a password,
+ AppArmor, journald, clock synchronization, the screen lock and automatic
+ login, describes the hardware and the listening ports, and posts the outcome
+ to a collector, queueing the reports while it is unreachable. Runs only once
+ /etc/optionfactory-posture/config sets POSTURE_COLLECTOR.
+
+Package: pinch
+Architecture: amd64
+Version: 1.1.4-1
+Priority: optional
+Section: devel
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 6127
+Suggests: docker-intrude, docker-bluff
+Filename: pool/main/pinch_1.1.4-1_amd64.deb
+Size: 2464684
+MD5sum: 9ab2918cdff6233d2752b96423969c12
+SHA1: bc943871308b76da32b2f4f01f42914631268cb4
+SHA256: ecdfa4abbee015e1f1a4e41dca41d8b2b67cc21aeb02eb5ddde6c738f9723054
+SHA512: 98dc328a8580e5d1f2c0c920493a3f458ab4d735bc5eb6d2e9d2ca91b404eee5842d06a0b6225d4f5ec8df4586ce8c84d965de94db52eeae4170f85563f2a234
+Homepage: https://github.com/optionfactory/pinch
+Description: Executable workflow manifest and process supervisor
+ A terminal-based process supervisor and developer workflow runner: a single
+ pinch.yaml supervises a project's local background daemons, Docker
+ namespaces and interactive TUI tasks.
+
+Package: rbw
+Architecture: amd64
+Version: 1.15.0-1
+Priority: optional
+Section: utils
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 17211
+Depends: pinentry
+Filename: pool/main/rbw_1.15.0-1_amd64.deb
+Size: 7339290
+MD5sum: 604bcd112c232ec175bde10a61451d57
+SHA1: 575d284c52476bf669bd47a9a43c081a0cfb38f2
+SHA256: 168999ebb7cc807ab83b97c4231cdacf16f276322dff9882c5fd10925187cace
+SHA512: 55026cced97a03f28aa1e87c8e6b4cd528ea54177dc1e94ee999ff2134993626edd5ccdb345c4ad64acfb5d585c1166a24d5e3571185a482e1879e4657cde79e
+Homepage: https://github.com/doy/rbw
+Description: Unofficial Bitwarden command line client
+ Reads the vault of a Bitwarden or Vaultwarden server from the command line.
+ rbw-agent keeps the unlocked keys in memory until the lock timeout, like
+ ssh-agent, so the master password is asked once, through pinentry.
+ Upstream release binaries, repackaged.
+
+Package: walt
+Architecture: amd64
+Version: 0.1.2-1
+Priority: optional
+Section: web
+Maintainer: Roberto Ferranti <roberto@optionfactory.net>
+Installed-Size: 10914
+Filename: pool/main/walt_0.1.2-1_amd64.deb
+Size: 4150218
+MD5sum: 9445da960e0564f273b05d49da0006c7
+SHA1: 7050cb0edbcfa6f3aa9d1a03c8c09c0de0b49187
+SHA256: e5e43ab9d7b532b90865e968c2d0ad2fb42eef528df4b715bbf50ba341da5b3b
+SHA512: cb98e7fe85a8acd7225e6363558575e2d1c8f95055021427978424d06139b5a498efebe6dee9384c5f48e29e2c161dfcff0106db9b0f80aa68f3901bdf8756cf
+Homepage: https://github.com/optionfactory/walt
+Description: A static site behind a Google login, replaced by a publication with a token
+ Serves a static site, generated elsewhere, to the accounts of one Google
+ Workspace domain, and replaces it with the site a publication brings. The
+ binary only: the service, its user and its settings are up to the server.
+
