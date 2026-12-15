@@ -1,0 +1,18 @@
+name: stan
+arch: amd64
+version: ${VERSION}
+release: 1
+maintainer: Roberto Ferranti <roberto@optionfactory.net>
+homepage: https://github.com/optionfactory/stan
+license: MIT
+section: utils
+description: |-
+  A weekly report of the market opportunities of a company, published to walt
+  Searches the news and the regulations named in a brief with the Claude API,
+  writes a report of the opportunities the company can still build a product
+  for, archives it, and publishes the whole archive as a static site to walt.
+  The binary only: the timer, its user and its settings are up to the host.
+contents:
+  - src: ./stan
+    dst: /usr/bin/stan
+    file_info: {mode: 0755}
